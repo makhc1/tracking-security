@@ -1,0 +1,297 @@
+{
+  "updated_at": "2026-12-05T17:47:03Z",
+  "defcon_level": 2,
+  "threat_status": "DEFCON 2 // THREAT ELEVATED",
+  "sources": [
+    "Cloudflare Radar (ID)",
+    "abuse.ch Feodo/ThreatFox",
+    "SANS DShield"
+  ],
+  "metrics": {
+    "mitigated_ddos_share_id": 68.4,
+    "active_ioc_count": 564,
+    "compromised_local_nodes": 19,
+    "peak_bps_index": 94.2,
+    "total_threat_actors": 1420
+  },
+  "top_attack_origins": [
+    {
+      "country": "CN",
+      "name": "China",
+      "count": 1940,
+      "share": 0.32
+    },
+    {
+      "country": "RU",
+      "name": "Russia",
+      "count": 1340,
+      "share": 0.22
+    },
+    {
+      "country": "US",
+      "name": "United States",
+      "count": 980,
+      "share": 0.16
+    },
+    {
+      "country": "BR",
+      "name": "Brazil",
+      "count": 620,
+      "share": 0.1
+    },
+    {
+      "country": "VN",
+      "name": "Vietnam",
+      "count": 480,
+      "share": 0.08
+    },
+    {
+      "country": "IN",
+      "name": "India",
+      "count": 310,
+      "share": 0.05
+    },
+    {
+      "country": "NL",
+      "name": "Netherlands",
+      "count": 220,
+      "share": 0.04
+    },
+    {
+      "country": "ID",
+      "name": "Indonesia (Domestic)",
+      "count": 190,
+      "share": 0.03
+    }
+  ],
+  "attack_types": [
+    {
+      "type": "SYN_FLOOD",
+      "label": "L3/4 SYN Flood",
+      "share": 0.38,
+      "count": 2350
+    },
+    {
+      "type": "HTTP_DDOS",
+      "label": "L7 HTTP Flood",
+      "share": 0.29,
+      "count": 1780
+    },
+    {
+      "type": "SSH_BRUTE",
+      "label": "SSH Brute-Force (Port 22)",
+      "share": 0.18,
+      "count": 1120
+    },
+    {
+      "type": "BOTNET_C2",
+      "label": "Feodo/Mirai Botnet C2",
+      "share": 0.15,
+      "count": 920
+    }
+  ],
+  "trend_24h": [
+    {
+      "ts": "2026-12-04T18:00:00Z",
+      "value": 176,
+      "hour": "18:00",
+      "intensity": 43
+    },
+    {
+      "ts": "2026-12-04T19:00:00Z",
+      "value": 155,
+      "hour": "19:00",
+      "intensity": 41
+    },
+    {
+      "ts": "2026-12-04T20:00:00Z",
+      "value": 157,
+      "hour": "20:00",
+      "intensity": 37
+    },
+    {
+      "ts": "2026-12-04T21:00:00Z",
+      "value": 140,
+      "hour": "21:00",
+      "intensity": 37
+    },
+    {
+      "ts": "2026-12-04T22:00:00Z",
+      "value": 157,
+      "hour": "22:00",
+      "intensity": 37
+    },
+    {
+      "ts": "2026-12-04T23:00:00Z",
+      "value": 198,
+      "hour": "23:00",
+      "intensity": 52
+    },
+    {
+      "ts": "2026-12-05T00:00:00Z",
+      "value": 264,
+      "hour": "00:00",
+      "intensity": 72
+    },
+    {
+      "ts": "2026-12-05T01:00:00Z",
+      "value": 313,
+      "hour": "01:00",
+      "intensity": 86
+    },
+    {
+      "ts": "2026-12-05T02:00:00Z",
+      "value": 317,
+      "hour": "02:00",
+      "intensity": 87
+    },
+    {
+      "ts": "2026-12-05T03:00:00Z",
+      "value": 364,
+      "hour": "03:00",
+      "intensity": 98
+    },
+    {
+      "ts": "2026-12-05T04:00:00Z",
+      "value": 370,
+      "hour": "04:00",
+      "intensity": 100
+    },
+    {
+      "ts": "2026-12-05T05:00:00Z",
+      "value": 339,
+      "hour": "05:00",
+      "intensity": 89
+    },
+    {
+      "ts": "2026-12-05T06:00:00Z",
+      "value": 307,
+      "hour": "06:00",
+      "intensity": 85
+    },
+    {
+      "ts": "2026-12-05T07:00:00Z",
+      "value": 315,
+      "hour": "07:00",
+      "intensity": 83
+    },
+    {
+      "ts": "2026-12-05T08:00:00Z",
+      "value": 303,
+      "hour": "08:00",
+      "intensity": 83
+    },
+    {
+      "ts": "2026-12-05T09:00:00Z",
+      "value": 335,
+      "hour": "09:00",
+      "intensity": 91
+    },
+    {
+      "ts": "2026-12-05T10:00:00Z",
+      "value": 344,
+      "hour": "10:00",
+      "intensity": 95
+    },
+    {
+      "ts": "2026-12-05T11:00:00Z",
+      "value": 367,
+      "hour": "11:00",
+      "intensity": 99
+    },
+    {
+      "ts": "2026-12-05T12:00:00Z",
+      "value": 375,
+      "hour": "12:00",
+      "intensity": 100
+    },
+    {
+      "ts": "2026-12-05T13:00:00Z",
+      "value": 327,
+      "hour": "13:00",
+      "intensity": 90
+    },
+    {
+      "ts": "2026-12-05T14:00:00Z",
+      "value": 304,
+      "hour": "14:00",
+      "intensity": 84
+    },
+    {
+      "ts": "2026-12-05T15:00:00Z",
+      "value": 287,
+      "hour": "15:00",
+      "intensity": 79
+    },
+    {
+      "ts": "2026-12-05T16:00:00Z",
+      "value": 220,
+      "hour": "16:00",
+      "intensity": 60
+    },
+    {
+      "ts": "2026-12-05T17:00:00Z",
+      "value": 198,
+      "hour": "17:00",
+      "intensity": 53
+    }
+  ],
+  "ixp_status": [
+    {
+      "code": "JKT-IXP",
+      "name": "Jakarta (IIX/OpenIXP)",
+      "status": "HEAVY_LOAD",
+      "pps_k": 480,
+      "threat_pct": 88
+    },
+    {
+      "code": "SUB-IXP",
+      "name": "Surabaya",
+      "status": "ELEVATED",
+      "pps_k": 210,
+      "threat_pct": 64
+    },
+    {
+      "code": "BTH-IXP",
+      "name": "Batam Hub",
+      "status": "GUARDED",
+      "pps_k": 145,
+      "threat_pct": 52
+    },
+    {
+      "code": "KNO-IXP",
+      "name": "Medan Gateway",
+      "status": "GUARDED",
+      "pps_k": 110,
+      "threat_pct": 45
+    },
+    {
+      "code": "UPG-IXP",
+      "name": "Makassar",
+      "status": "NORMAL",
+      "pps_k": 85,
+      "threat_pct": 32
+    },
+    {
+      "code": "DPS-IXP",
+      "name": "Denpasar",
+      "status": "NORMAL",
+      "pps_k": 65,
+      "threat_pct": 28
+    },
+    {
+      "code": "BPN-IXP",
+      "name": "Balikpapan (IKN)",
+      "status": "GUARDED",
+      "pps_k": 72,
+      "threat_pct": 41
+    },
+    {
+      "code": "DJJ-IXP",
+      "name": "Jayapura",
+      "status": "NORMAL",
+      "pps_k": 38,
+      "threat_pct": 19
+    }
+  ]
+}
